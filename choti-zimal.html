@@ -14,14 +14,19 @@
       margin: 0;
       display: grid;
       place-items: center;
-      overflow: hidden;
+      padding: 24px;
       background: linear-gradient(135deg, #ffe6f2, #fff5ba, #d9f4ff);
       font-family: "Trebuchet MS", sans-serif;
     }
 
+    .page {
+      width: min(100%, 760px);
+      text-align: center;
+    }
+
     .card {
       position: relative;
-      padding: 48px 64px;
+      padding: 64px 32px;
       border: 4px solid white;
       border-radius: 32px;
       background: rgba(255, 255, 255, 0.72);
@@ -38,6 +43,42 @@
       text-shadow:
         3px 3px 0 #ffd166,
         6px 6px 0 #72d6c9;
+    }
+
+    .subtitle {
+      margin: 16px 0 0;
+      color: #a45b83;
+      font-size: 18px;
+    }
+
+    .navigation {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .navigation a {
+      padding: 11px 18px;
+      border: 2px solid rgba(255, 255, 255, 0.9);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.68);
+      color: #9b4c78;
+      font-weight: bold;
+      text-decoration: none;
+      transition: transform 160ms ease, background 160ms ease;
+    }
+
+    .navigation a:hover,
+    .navigation a:focus-visible {
+      transform: translateY(-3px);
+      background: #fff;
+    }
+
+    .navigation a[aria-current="page"] {
+      background: #ff69b4;
+      color: white;
     }
 
     .heart {
@@ -78,10 +119,18 @@
   </style>
 </head>
 <body>
-  <main class="card">
-    <span class="heart" aria-hidden="true">♥</span>
-    <h1>choti zimal</h1>
-    <span class="heart" aria-hidden="true">♥</span>
+  <main class="page">
+    <section class="card">
+      <span class="heart" aria-hidden="true">♥</span>
+      <h1>choti zimal</h1>
+      <p class="subtitle">A little sunshine, wrapped in love ☀️</p>
+      <span class="heart" aria-hidden="true">♥</span>
+    </section>
+    <nav class="navigation" aria-label="Meet the family">
+      <a href="choti-zimal.html" aria-current="page">Choti Zimal</a>
+      <a href="mirha.html">Mirha</a>
+      <a href="salaar.html">Salaar</a>
+    </nav>
   </main>
 </body>
 </html>
